@@ -1,0 +1,12 @@
+{
+  "id": "STS2-RunShowcase",
+  "pck_name": "STS2-RunShowcase",
+  "name": "STS2-RunShowcase",
+  "version": "1.0.0",
+  "author": "YourName",
+  "description": "生成精美的战绩展示图，支持多人战绩对比展示。在百科大全历史记录中添加生成战绩图按钮。",
+  "dependencies": [],
+  "has_pck": true,
+  "has_dll": true,
+  "affects_gameplay": false
+}

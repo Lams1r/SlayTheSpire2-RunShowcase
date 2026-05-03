@@ -1,0 +1,87 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# C# sources
+*.cs text diff=csharp
+*.csx text diff=csharp
+
+# Visual Studio / MSBuild
+*.sln text eol=crlf
+*.csproj text
+*.vbproj text
+*.fsproj text
+*.dbproj text
+*.props text
+*.targets text
+*.config text
+*.nuspec text
+
+# Resources
+*.resx text
+*.resources binary
+
+# Images
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.bmp binary
+*.ico binary
+*.svg text
+
+# Documents
+*.md text diff=markdown
+*.txt text
+*.csv text
+*.json text
+*.xml text
+*.yaml text
+*.yml text
+
+# Scripts
+*.sh text eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Compiled
+*.dll binary
+*.exe binary
+*.pdb binary
+*.ilk binary
+
+# Archives
+*.zip binary
+*.7z binary
+*.gz binary
+*.tar binary
+
+# Unity
+*.unity text
+*.prefab text
+*.asset text
+*.mat text
+*.anim text
+*.controller text
+*.overrideController text
+*.physicMaterial binary
+*.physicsMaterial2D binary
+*.meta text
+*.unitypackage binary
+
+# IDE
+*.vs text
+*.suo binary
+*.user text
+*.userprefs text
+*.pidb binary
+*.booproj text
+*.svd binary
+*.pdb binary
+*.mdb binary
+*.opendb binary
+*.VC.db binary
+
+# OS
+.DS_Store binary
+Thumbs.db binary

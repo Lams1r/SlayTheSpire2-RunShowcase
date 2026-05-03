@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <AssemblyName>STS2-RunShowcase</AssemblyName>
+    <RootNamespace>STS2_RunShowcase</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Version>1.0.0</Version>
+    <Description>Slay the Spire 2 Run Showcase Mod - Generate beautiful run history images</Description>
+    <Authors>YourName</Authors>
+    <Company>STS2-RunShowcase</Company>
+    <Product>STS2-RunShowcase</Product>
+    <OutputType>Library</OutputType>
+  </PropertyGroup>
+
+  <!-- Godot SDK 引用 -->
+  <ItemGroup>
+    <Reference Include="GodotSharp">
+      <HintPath>$(GamePath)/GodotSharp/GodotSharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="GodotSharpEditor">
+      <HintPath>$(GamePath)/GodotSharp/GodotSharpEditor.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <!-- 游戏程序集引用 -->
+  <ItemGroup>
+    <Reference Include="SlayTheSpire2">
+      <HintPath>$(GamePath)/SlayTheSpire2.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <!-- 输出设置 -->
+  <PropertyGroup>
+    <OutputPath>..\..\mod\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+  </PropertyGroup>
+
+</Project>
